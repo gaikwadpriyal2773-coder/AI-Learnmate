@@ -16,8 +16,8 @@ LearnMate AI is a Streamlit capstone prototype that gives learners a patient AI 
 
 ## Pages
 
-| **Page** | **What it does** |
-|---|---|
+| Page | What it does |
+| --- | --- |
 | Home | Daily overview, recommended next topic, quick actions, and personal metrics. |
 | AI Tutor | Chat-based explanations with topic grounding and suggested follow-ups. |
 | Subjects | Browse all subjects and topics, see mastery, and jump into a mixed quiz. |
@@ -31,7 +31,7 @@ LearnMate AI is a Streamlit capstone prototype that gives learners a patient AI 
 
 ### Windows
 
-```bash
+```powershell
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -53,8 +53,8 @@ The app opens at `http://localhost:8501`. Choose **Explore the demo learner** on
 
 LearnMate runs in **guided demo mode** by default. To enable live AI, provide an API key through the sidebar **AI settings**, environment variables, or Streamlit secrets.
 
-| **Setting** | **Default** | **Purpose** |
-|---|---|---|
+| Setting | Default | Purpose |
+| --- | --- | --- |
 | `OPENAI_API_KEY` | *(empty)* | Enables live AI tutoring and AI-generated quizzes. |
 | `OPENAI_BASE_URL` | `https://api.openai.com/v1` | Any OpenAI-compatible endpoint, e.g. OpenRouter or a local server. |
 | `OPENAI_MODEL` | `gpt-4o-mini` | Model ID understood by your provider. |
@@ -63,7 +63,7 @@ LearnMate runs in **guided demo mode** by default. To enable live AI, provide an
 For Streamlit Community Cloud, add the same values under **App settings → Secrets**:
 
 ```toml
-OPENAI_API_KEY = "your-api-key"
+OPENAI_API_KEY = "sk-..."
 OPENAI_BASE_URL = "https://api.openai.com/v1"
 OPENAI_MODEL = "gpt-4o-mini"
 ```
@@ -77,8 +77,8 @@ Notes:
 
 ## Content coverage
 
-| **Subject** | **Topics** |
-|---|---|
+| Subject | Topics |
+| --- | --- |
 | Mathematics | Linear Equations · Geometry Basics · Probability Basics |
 | Physics | Newton's Laws of Motion · Electricity & Ohm's Law · Light & Optics |
 | Chemistry | Atomic Structure · Acids, Bases & pH · Chemical Reactions |
@@ -116,7 +116,7 @@ learnmate-ai/
 
 ## Tests
 
-```bash
+```powershell
 pip install -r requirements-dev.txt
 python -m pytest -q
 ```
@@ -126,7 +126,7 @@ The suite covers content integrity, database behaviour, quiz scoring and validat
 ## Deploy to Streamlit Community Cloud
 
 1. Upload this folder to a GitHub repository.
-2. Go to [Streamlit Community Cloud](https://share.streamlit.io/) and choose **New app**.
+2. Go to [share.streamlit.io](https://share.streamlit.io) and choose **New app**.
 3. Select the repository, branch, and `app.py` as the entry point.
 4. (Optional) Add AI credentials under **Advanced settings → Secrets** using the TOML snippet above.
 5. Deploy.
@@ -141,11 +141,14 @@ On Streamlit Community Cloud the filesystem is ephemeral, so the SQLite database
 - AI-generated quizzes are validated for structure and answer integrity, with automatic fallback to the curated bank if a response is malformed.
 - Streamlit Community Cloud's ephemeral storage means demo progress is not guaranteed across restarts.
 
-## SD4 framing
+## SDG 4 framing
 
 SDG 4 calls for inclusive, equitable, quality education and lifelong learning opportunities for all. LearnMate AI demonstrates how a low-cost, accessible tutor can personalise explanations, give every learner immediate practice with feedback, and surface what to study next — without requiring a paid subscription, a powerful device, or a live AI key.
 
-Tech stack
+## Tech stack
 
 Python · Streamlit · SQLite · pandas · Plotly · requests
+
+---
+
 Built as an AI Capstone Project prototype. Content is curated for demonstration purposes.
